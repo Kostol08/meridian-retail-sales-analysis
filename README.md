@@ -21,7 +21,7 @@ The objective was to understand sales trends, identify the best-performing produ
 - Developed an interactive dashboard to communicate findings.
 
 ## Dashboard
-![Retail Sales Dashboard](dashboard.png)
+![Retail Sales Dashboard](dashboard.PNG)
 
 ## Key Findings
 1. Electronics generated the highest Net Revenue (₦3,848,625) and Estimated Gross Profit (₦1,257,525).
